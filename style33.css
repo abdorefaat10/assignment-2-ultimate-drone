@@ -1,0 +1,515 @@
+html{
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+}
+.nav {
+  background-color: #e1e1e1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+.container {
+  margin: auto;
+  width: 90%;
+}
+.nav .container .parent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.parent .left-nav img {
+  width: 40px;
+  background-color: rgb(140, 0, 255);
+  border-radius: 10px;
+  margin: 7px 0;
+  padding: 10px;
+}
+.parent .left-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.parent .right-nav ul li a {
+  color: #333;
+  text-decoration: none;
+}
+.parent .right-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.parent .right-nav {
+  display: flex;
+  align-items: center;
+}
+.my-hero .container .parent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 110px;
+}
+.my-hero .container .parent .left-h {
+  width: 46%;
+  margin-top: 10px;
+  position: relative;
+}
+.my-hero .container .parent .left-h .ll{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    font-size: small;
+    background-color: #8213b5;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.my-hero .container .parent .right-h {
+  width: 46%;
+}
+.my-hero .container .parent .left-h img {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: #e1e1e1 solid 2px;
+}
+.my-hero .container .parent .right-h button {
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: rgb(140, 0, 255);
+  color: white;
+}
+.my-hero .container .parent .right-h h1 {
+  font-size: 50px;
+}
+.my-hero .container .parent .right-h span {
+  color: rgb(140, 0, 255);
+}
+.my-hero .container .parent .right-h p {
+  font-size: 20px;
+}
+.my-hero .container .parent .right-h .bb .w {
+  color: red;
+  background: pink;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+.my-hero .container .parent .right-h .bb .q {
+  margin-right: 10px;
+  font: bold;
+  font-size: 30px;
+  color: black;
+}
+.my-hero .container .parent .right-h .bl {
+  border: 2px solid transparent;
+  width: 100%;
+  border-radius: 40px;
+  padding: 20px 0;
+  background-color: rgb(140, 0, 255);
+  color: white;
+  font-size: 25px;
+}
+.my-hero .container .parent .right-h .br {
+  border: 2px solid #e1e1e1;
+  width: 100%;
+  border-radius: 40px;
+  margin-top: 20px;
+  padding: 20px 0;
+  background-color: white;
+  color: #333;
+  font-size: 25px;
+}
+.my-hero .container .parent .right-h .bl img {
+  width: 25px;
+  margin-right: 15px;
+}
+
+.my-hero .container .parent .right-h .br img {
+  width: 25px;
+  margin-right: 15px;
+}
+.my-key {
+  background-color: #e1e1e1;
+  margin-top: 50px;
+  overflow: auto;
+}
+.my-key .hh {
+  text-align: center;
+  padding-top: 30px;
+}
+.my-key .hh span {
+  color: rgb(140, 0, 255);
+}
+.my-key .container .parent {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 50px;
+}
+.my-key .container .parent .aa {
+  background-color: white;
+  border-radius: 20px;
+  width: 28%;
+  padding: 20px;
+}
+.my-key .container .parent .aa img {
+  width: 50px;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  background-color: rgba(127, 255, 212, 0.192);
+}
+.my-key .container .parent .aa .c {
+  color: aqua;
+}
+.my-key .container .parent .aa .k {
+  font-weight: bold;
+  font-size: 50px;
+  color: blueviolet;
+}
+.my-key .container .parent2 {
+  background-color: blueviolet;
+  margin: 20px 0 20px 0;
+
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+.my-key .container .parent2 .child2 {
+  margin: 60px;
+}
+.my-key .container .parent2 .child1 {
+  margin: 20px;
+}
+.my-key .container .parent2 .child2 button {
+  padding: 20px;
+  border-radius: 30px;
+  color: blueviolet;
+  border: transparent;
+}
+.cust .hh {
+  text-align: center;
+  padding-top: 30px;
+}
+.cust .hh span {
+  color: rgb(140, 0, 255);
+}
+.cust .container .parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 50px;
+}
+.cust .container .parent .ch1 {
+  width: 30%;
+  border: 2px solid #e1e1e1;
+  border-radius: 20px;
+  text-align: center;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+
+}
+.cust .container .parent .ch1 .st{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+.bar {
+    width: 300px;
+    height: 15px;
+    background-color: #e5eaf5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background-color: #d6a900;
+    border-radius: 20px;
+}
+
+.five {
+    width: 78%;
+}
+
+.four {
+    width: 15%;
+}
+
+.three {
+    width: 5%;
+}
+
+.two {
+    width: 1.5%;
+}
+
+.one {
+    width: 0.5%;
+}
+.cust .container .parent .ch1 .bo {
+    display: flex;
+    justify-content: space-around;
+    
+    
+}
+.cust .container .parent .ch1 hr{
+width: 90%;
+margin: auto;
+}
+
+.cust .container .parent .ch1 .bo h2 {
+    color:black;
+    margin-bottom: 5px;
+}
+
+.cust .container .parent .ch1 .bo p {
+    color: black;
+    margin-top: 0;
+}
+.cust .container .parent .ch1 img {
+  width: 40px;
+}
+.cust .container .parent .ch2 {
+  width: 65%;
+ display: flex;
+  flex-wrap: wrap;
+ gap: 15px;
+}
+.cust .container .parent .ch2 .ma {
+     border: 2px solid #e1e1e1;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+   flex-wrap: wrap;
+   
+}
+.cust .container .parent .ch2 .ma .m1 img {
+  width: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+  margin-top: 25px;
+  border: 2px solid rgb(140, 0, 255);
+}
+.cust .container .parent .ch2 .ma .m {
+  width: 50%;
+  margin: 30px;
+  display: flex;
+}
+.cust .container .parent .ch2 .ma .m2 img {
+  width: 30px;
+}
+.cust .container .parent .ch2 .ma .m2 span {
+  vertical-align: middle;
+}
+.cust .container .parent .ch2 .ma .m2{
+ text-align: center;
+}
+.cust .container .parent .ch2 .ma .m2 .oo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cust .container .parent .ch2 .ma .a {
+  margin-top: 40px;
+  margin-right: 40px;
+  text-align: right;
+}
+.cust .container .parent .ch2 .ma .a button {
+  border-radius: 20px;
+  border: transparent;
+  background-color: #e1e1e1;
+  padding: 10px;
+  color: blueviolet;
+}
+.cust .container .parent .ch2 .ma p{
+    margin-left: 40px;
+    line-height: 2;
+}
+.cust .container .parent .ch2 button {
+    margin: auto;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: rgb(140, 0, 255);
+  color: white;
+}
+.set {
+  background-color: #e1e1e1;
+  margin-top: 50px;}
+.set .hh {
+  text-align: center;
+  padding-top: 30px;
+}
+.set .hh span {
+  color: rgb(140, 0, 255);
+}
+.set .container{
+    overflow: auto;
+}
+.set .container .parent{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    box-sizing: border-box;
+}
+.set .container .parent .child{
+    width: 20%;
+    border: 2px solid rgba(128, 128, 128, 0.13) ;
+    background-color: white;
+    border-radius: 20px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+  padding: 20px;
+}
+.set .container .parent .child .c{
+    width: 90%; 
+    position: relative;
+}
+
+.set .container .parent .child .c .acs{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    font-size: small;
+    background-color: #13b5b5;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.set .container .parent .child .c .fo{
+    background-color: #e46d0b;
+}
+.set .container .parent .child .c .th{
+    background-color: #0bd6e4;
+}
+.set .container .parent .child .c .to{
+    background-color: #24e40b;
+}
+
+
+.set .container .parent .child .c img{
+    width:100%;
+    border-radius: 20px;
+    display: block;
+  
+}
+.set .container .parent .child .c .bu{
+    display: flex;
+    justify-content: space-between;
+}
+.set .container .parent .child .c .bu button{
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: rgb(140, 0, 255);
+  color: white;
+}
+.set .container .parent .child .c span{
+    font-weight: bold;
+    font-size: 30px;
+}
+.set .container .b button{
+  border: 2px solid rgb(140, 0, 255);;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: white;
+  color: rgb(140, 0, 255);;
+  display: block;
+  margin: 20px auto;
+}
+.dj {
+  background-color:rgb(4, 1, 17);
+overflow: auto;}
+.dj .container .parent{
+    display: flex;
+    justify-content: space-between;
+    }
+    .dj .container .parent .child{
+        color: white;
+        margin-top: 50px; 
+        width: 22%;
+    }
+    .dj .container .parent .child .left-t img{
+        width: 50px;
+        background-color: blueviolet;
+        border-radius: 10px;
+        padding: 10px;
+}
+.dj .parent .child .left-t {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.dj .container .parent .child .left-r img{
+        width: 25px;
+        background-color:rgba(23, 10, 85, 0.425);
+        border-radius: 10px;
+        padding: 10px;
+        margin-right: 10px;
+    }
+    .dj .container .parent .child .p p{
+        color: grey;
+    }
+    .dj .container .ppp{
+        display: flex;
+        justify-content: space-between;
+    }
+    .dj .container .ppp .p1 p{
+        color: white;
+    }
+     .dj .container .ppp .p2 img{
+        width: 50px;
+        background-color: white;
+        border-radius: 10px;
+        padding: 20px;
+        margin-right: 7px;
+     }
+    
+.my-hero .container .parent .right-h .bl:hover {
+   transform: scale(1.1);
+}
+.my-hero .container .parent .right-h .br:hover {
+   transform: scale(1.1);
+}
+.my-key .container .parent .aa:hover {
+   transform: translatey(-2%);
+}
+.cust .container .parent .ch2 button:hover {
+   background-color: white;
+   color: #8213b5;
+   border: 2px solid #8213b5;
+}
+.set .container .parent .child:hover img {
+   transform: scale(1.04);
+}
+.set .container .b button:hover {
+   background-color: #8213b5;
+   color: white;
+   border: 2px solid #8213b5;
+}
+.dj .container .parent .child .left-r img:hover {
+   background-color: #0bd6e4;
+}
+.dj .container .parent .child .left-r .img3:hover {
+   background-color: #e40b9c;
+}
+.dj .container .parent .child .left-r .img4:hover {
+   background-color: #e40b0b;
+}
